@@ -28,3 +28,13 @@ https://github.com/thies/total-return-to-real-estate (commit 2d083e3, accessed 3
 
 The rent price index used for the outlier filter, the 30% cost fraction and the
 13% tax level used for the years before 1923 are also taken from the authors.
+
+## Website
+`index.html` is a self-contained interactive page about the paper for a general
+audience (no server, no external libraries). `code/05_web_data.R`, run as part of
+`main.R`, writes the replication results into the block between the `DATA_START`
+and `DATA_END` markers. Values quoted from the published paper (Tables 2 and 3 and
+the text) are typed directly into the page. The fonts (Bricolage Grotesque and
+Source Sans 3, SIL Open Font License) are embedded in the file.
+
+To publish with GitHub Pages: Settings, Pages, Deploy from a branch, `main`, `/ (root)`.
